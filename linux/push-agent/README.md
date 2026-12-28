@@ -58,13 +58,13 @@ lewat systemd timer di server.
 Server (sekali saja):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/itlicensehq25/checkmk-cabang/main/push-agent/server/install-server.sh | bash
+curl -fsSL https://raw.githubusercontent.com/itlicensehq25/checkmk-cabang/main/linux/push-agent/server/install-server.sh | bash
 ```
 
 Host (tiap perangkat):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/itlicensehq25/checkmk-cabang/main/push-agent/install-host.sh | bash
+curl -fsSL https://raw.githubusercontent.com/itlicensehq25/checkmk-cabang/main/linux/push-agent/install-host.sh | bash
 ```
 
 Installer host meminta kunci pendaftaran, kode asset, dan cabang.
