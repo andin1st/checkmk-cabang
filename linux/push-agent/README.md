@@ -52,3 +52,19 @@ membaca `pending-hosts.json` dari pendaftaran, membuat host dengan alias
 kode asset di folder cabang, rule data source program, menjalankan
 discovery, dan Activate Changes. Jalankan berkala, misalnya tiap menit
 lewat systemd timer di server.
+
+## Oneliner
+
+Server (sekali saja):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/itlicensehq25/checkmk-cabang/main/push-agent/server/install-server.sh | bash
+```
+
+Host (tiap perangkat):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/itlicensehq25/checkmk-cabang/main/push-agent/install-host.sh | bash
+```
+
+Installer host meminta kunci pendaftaran, kode asset, dan cabang.
